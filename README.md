@@ -17,7 +17,7 @@ the image and installs without an internet connection; everything else on it is 
 The installer draws on the picture the firmware sets up, so the medium carries no graphics drivers
 and works on every graphics card.
 
-`build-iso.sh` in [tooling](https://github.com/Hale-Linux/tooling) runs all steps on a build machine.
+`build-iso.sh` in [tooling](https://github.com/HaleLinux/tooling) runs all steps on a build machine.
 
 ## Licence
 
